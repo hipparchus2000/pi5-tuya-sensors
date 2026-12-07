@@ -1,0 +1,11 @@
+# Tuya credentials and data - never commit these
+devices.json
+tinytuya.json
+tuya-raw.json
+snapshot.json
+sensors.db
+sensors.db-wal
+sensors.db-shm
+sensor-log.csv
+*.log
+__pycache__/
